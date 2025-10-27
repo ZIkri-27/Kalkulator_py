@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web dari Python</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Halo dari Flask!</h1>
+        <p>Ini adalah web yang dibuat menggunakan Python + Flask.</p>
+        <a href="{{ url_for('kalkulator') }}">
+            <button class="btn">Buka Kalkulator</button>
+        </a>
+    </div>
+</body>
+</html>
